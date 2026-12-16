@@ -7,7 +7,7 @@ import safetensors
 
 import torchvision.transforms.functional as F
 
-def read_image(filename: str, out: torch.Tensor=None) -> torch.Tensor:
+def read_image(filename: str, out: torch.Tensor=None) -> torch.Tensor :
     '''
     Read a local image file into a float tensor (pixel values are normalized to [0, 1], CxHxW)
 
